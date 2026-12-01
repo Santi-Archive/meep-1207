@@ -210,5 +210,13 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.31021, 9.32846]
+  },
+  {
+    "id": "oathtaking-date",
+    "title": "Oathtaking Date",
+    "date": "2026-02",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.30579, 9.32053]
   }
 ];
