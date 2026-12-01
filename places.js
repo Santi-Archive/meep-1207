@@ -314,5 +314,14 @@ window.PLACES = [
     "category": "food",
     "city": "Siquijor",
     "coords": [123.52851, 9.13177]
+  },
+  {
+    "id": "runik",
+    "title": "RUNIK",
+    "date": "2026-06-14",
+    "category": "date",
+    "city": "Siquijor",
+    "coords": [123.51387, 9.13928],
+    "note": "Birthday Dinner"
   }
 ];
