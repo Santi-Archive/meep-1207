@@ -266,5 +266,13 @@ window.PLACES = [
     "category": "date",
     "city": "Dumaguete",
     "coords": [123.30326, 9.29888]
+  },
+  {
+    "id": "birthday-trip",
+    "title": "Birthday Trip",
+    "date": "2026-06-13",
+    "category": "home",
+    "city": "Siquijor",
+    "coords": [123.51259, 9.14212]
   }
 ];
