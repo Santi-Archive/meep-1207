@@ -194,5 +194,13 @@ window.PLACES = [
     "category": "home",
     "city": "Dumaguete",
     "coords": [123.3122, 9.32165]
+  },
+  {
+    "id": "movie-date",
+    "title": "Movie Date",
+    "date": "2026-02",
+    "category": "home",
+    "city": "Sibulan",
+    "coords": [123.27694, 9.35156]
   }
 ];
