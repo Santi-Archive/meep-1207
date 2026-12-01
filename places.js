@@ -32,4 +32,13 @@ window.CATEGORIES = {
   }
 };
 
-window.PLACES = [];
+window.PLACES = [
+  {
+    "id": "first-encounter",
+    "title": "First Encounter",
+    "date": "2025-08",
+    "category": "first",
+    "city": "Dumaguete",
+    "coords": [123.3011, 9.32079]
+  }
+];
