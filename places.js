@@ -387,5 +387,13 @@ window.PLACES = [
     "category": "food",
     "city": "Valencia",
     "coords": [123.246, 9.28143]
+  },
+  {
+    "id": "fiesta-valencia",
+    "title": "Fiesta Valencia",
+    "date": "2026-10",
+    "category": "food",
+    "city": "Valencia",
+    "coords": [123.24235, 9.28142]
   }
 ];
