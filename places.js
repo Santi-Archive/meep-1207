@@ -250,5 +250,13 @@ window.PLACES = [
     "category": "date",
     "city": "Dumaguete",
     "coords": [123.30741, 9.3105]
+  },
+  {
+    "id": "the-colony-movie-date",
+    "title": "The Colony Movie Date",
+    "date": "2026-06-01",
+    "category": "date",
+    "city": "Dumaguete",
+    "coords": [123.30326, 9.29888]
   }
 ];
