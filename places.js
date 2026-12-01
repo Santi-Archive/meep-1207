@@ -395,5 +395,13 @@ window.PLACES = [
     "category": "food",
     "city": "Valencia",
     "coords": [123.24235, 9.28142]
+  },
+  {
+    "id": "the-bunny-hop",
+    "title": "The Bunny Hop",
+    "date": "2026-11",
+    "category": "food",
+    "city": "Valencia",
+    "coords": [123.24535, 9.28119]
   }
 ];
