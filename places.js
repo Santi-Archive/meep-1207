@@ -298,5 +298,13 @@ window.PLACES = [
     "category": "food",
     "city": "Siquijor",
     "coords": [123.51196, 9.14196]
+  },
+  {
+    "id": "pitogo-cliff",
+    "title": "Pitogo Cliff",
+    "date": "2026-06-14",
+    "category": "trip",
+    "city": "Siquijor",
+    "coords": [123.52381, 9.1345]
   }
 ];
