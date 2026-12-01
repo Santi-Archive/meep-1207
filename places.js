@@ -379,5 +379,13 @@ window.PLACES = [
     "category": "date",
     "city": "Valencia",
     "coords": [123.24227, 9.28147]
+  },
+  {
+    "id": "cafe-mystika",
+    "title": "Cafe Mystika",
+    "date": "2026-10",
+    "category": "food",
+    "city": "Valencia",
+    "coords": [123.246, 9.28143]
   }
 ];
