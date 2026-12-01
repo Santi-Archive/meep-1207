@@ -355,5 +355,13 @@ window.PLACES = [
     "category": "date",
     "city": "Sibulan",
     "coords": [123.28176, 9.34251]
+  },
+  {
+    "id": "bazinga",
+    "title": "Bazinga",
+    "date": "2026-08",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.3009, 9.31632]
   }
 ];
