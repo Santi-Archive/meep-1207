@@ -32,14 +32,4 @@ window.CATEGORIES = {
   }
 };
 
-window.PLACES = [
-  {
-    "title": "Our first apartment",
-    "date": "2025-01",
-    "category": "home",
-    "city": "Brooklyn",
-    "coords": [-73.9442, 40.6782],
-    "note": "Example place.",
-    "id": "our-first-apartment"
-  }
-];
+window.PLACES = [];
