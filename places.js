@@ -120,5 +120,13 @@ window.PLACES = [
     "category": "date",
     "city": "Cebu",
     "coords": [123.90153, 10.30964]
+  },
+  {
+    "id": "domus",
+    "title": "Domus",
+    "date": "2025-11",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.30777, 9.31957]
   }
 ];
