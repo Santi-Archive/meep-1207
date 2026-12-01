@@ -371,5 +371,13 @@ window.PLACES = [
     "category": "date",
     "city": "Sibulan",
     "coords": [123.27773, 9.33766]
+  },
+  {
+    "id": "car-date",
+    "title": "Car Date",
+    "date": "2026-09",
+    "category": "date",
+    "city": "Valencia",
+    "coords": [123.24227, 9.28147]
   }
 ];
