@@ -34,15 +34,6 @@ window.CATEGORIES = {
 
 window.PLACES = [
   {
-    "title": "Our coffee spot",
-    "date": "2024-03-09",
-    "category": "food",
-    "city": "New York",
-    "coords": [-73.9897, 40.7359],
-    "note": "Example place.",
-    "id": "our-coffee-spot"
-  },
-  {
     "title": "Walking the bridge at sunset",
     "date": "2024-05-18",
     "category": "date",
