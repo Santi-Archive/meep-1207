@@ -79,5 +79,12 @@ window.PLACES = [
     "date": "2025-09",
     "category": "date",
     "coords": [123.30689, 9.30942]
+  },
+  {
+    "id": "lighthouse",
+    "title": "Lighthouse",
+    "date": "2025-09",
+    "category": "date",
+    "coords": [123.30683, 9.32641]
   }
 ];
