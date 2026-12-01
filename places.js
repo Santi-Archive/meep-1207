@@ -55,5 +55,13 @@ window.PLACES = [
     "date": "2025-08",
     "category": "date",
     "coords": [123.26958, 9.18697]
+  },
+  {
+    "id": "third-date",
+    "title": "Third Date",
+    "date": "2025-08",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.29301, 9.31252]
   }
 ];
