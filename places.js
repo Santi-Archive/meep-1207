@@ -93,7 +93,7 @@ window.PLACES = [
     "id": "farewell-overnight-date",
     "title": "Farewell Overnight Date",
     "date": "2025-09",
-    "category": "date",
+    "category": "home",
     "city": "Dumaguete",
     "coords": [123.30712, 9.31765]
   },
