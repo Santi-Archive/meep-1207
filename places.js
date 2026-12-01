@@ -54,6 +54,7 @@ window.PLACES = [
     "title": "Second Date",
     "date": "2025-08",
     "category": "date",
+    "city": "Dauin",
     "coords": [123.26958, 9.18697]
   },
   {
