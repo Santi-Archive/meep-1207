@@ -133,7 +133,7 @@ window.PLACES = [
     "id": "meltin-pot",
     "title": "Meltin Pot",
     "date": "2025-11",
-    "category": "date",
+    "category": "food",
     "city": "Dumaguete",
     "coords": [123.30724, 9.31997],
     "note": "PNLE Results"
