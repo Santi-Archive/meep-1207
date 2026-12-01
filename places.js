@@ -145,5 +145,13 @@ window.PLACES = [
     "city": "Dumaguete",
     "coords": [123.30723, 9.31988],
     "note": "PNLE Results"
+  },
+  {
+    "id": "day-one",
+    "title": "Day One",
+    "date": "2025-12-07",
+    "category": "first",
+    "city": "Valencia",
+    "coords": [123.24373, 9.28271]
   }
 ];
