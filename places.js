@@ -347,5 +347,13 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.31048, 9.32718]
+  },
+  {
+    "id": "pickleball",
+    "title": "Pickleball",
+    "date": "2026-08",
+    "category": "date",
+    "city": "Sibulan",
+    "coords": [123.28176, 9.34251]
   }
 ];
