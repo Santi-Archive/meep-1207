@@ -179,20 +179,20 @@ window.PLACES = [
     "coords": [123.31058, 9.32728]
   },
   {
+    "id": "adamo",
+    "title": "Adamo",
+    "date": "2026-01-07",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.30181, 9.31792],
+    "note": "First Monthsary"
+  },
+  {
     "id": "birthday-overnight",
     "title": "Birthday Overnight",
     "date": "2026-01-24",
     "category": "home",
     "city": "Dumaguete",
     "coords": [123.3122, 9.32165]
-  },
-  {
-    "id": "adamo",
-    "title": "Adamo",
-    "date": "2027-01-07",
-    "category": "food",
-    "city": "Dumaguete",
-    "coords": [123.30181, 9.31792],
-    "note": "First Monthsary"
   }
 ];
