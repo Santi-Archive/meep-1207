@@ -34,15 +34,6 @@ window.CATEGORIES = {
 
 window.PLACES = [
   {
-    "title": "Walking the bridge at sunset",
-    "date": "2024-05-18",
-    "category": "date",
-    "city": "New York",
-    "coords": [-73.9969, 40.7061],
-    "note": "Example place.",
-    "id": "walking-the-bridge-at-sunset"
-  },
-  {
     "title": "First trip together",
     "date": "2024-08-03",
     "category": "trip",
