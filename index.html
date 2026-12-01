@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Our Map</title>
+  <meta name="description" content="The places we've been together.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23d6455d' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" integrity="sha384-MinO0mNliZ3vwppuPOUnGa+iq619pfMhLVUXfC4LHwSCvF9H+6P/KO4Q7qBOYV5V" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map" aria-label="Map of our places"></div>
+
+  <aside id="panel" class="panel">
+    <button id="panelHandle" class="panel-handle" type="button" aria-label="Show or hide the list" aria-expanded="true"><span></span></button>
+
+    <header class="panel-head">
+      <p class="names" id="names"></p>
+      <h1 id="title">Our Map</h1>
+      <p class="stats" id="stats"></p>
+    </header>
+
+    <div class="controls">
+      <button id="playBtn" class="btn btn-primary" type="button">
+        <svg class="i-play" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12-7.5z"/></svg>
+        <svg class="i-stop" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M6 6h12v12H6z"/></svg>
+        <span>Play our story</span>
+      </button>
+      <label class="toggle">
+        <input type="checkbox" id="pathToggle" checked>
+        <span class="toggle-track"></span>
+        Our path
+      </label>
+    </div>
+
+    <div class="chips" id="chips" role="toolbar" aria-label="Filter by category"></div>
+
+    <ol class="timeline" id="timeline"></ol>
+
+    <!-- Add / edit a place -->
+    <form id="placeForm" class="editor" hidden novalidate>
+      <div class="editor-head">
+        <h2 id="placeFormTitle">Edit place</h2>
+        <p class="hint">Drag the heart, or tap the map, to move it.</p>
+      </div>
+      <div class="editor-body">
+        <label class="field"><span>Title</span><input name="title" maxlength="120" autocomplete="off"></label>
+        <div class="field-row">
+          <label class="field"><span>Date</span><input type="date" name="date"></label>
+          <label class="field"><span>Category</span><select name="category"></select></label>
+        </div>
+        <label class="check"><input type="checkbox" name="monthOnly"> Not sure of the exact day</label>
+        <label class="field"><span>City</span><input name="city" maxlength="80" autocomplete="off"></label>
+        <label class="field"><span>Note</span><textarea name="note" rows="4"></textarea></label>
+        <div class="field">
+          <span>Photo</span>
+          <div class="photo-field">
+            <img id="photoPreview" alt="" hidden>
+            <div class="photo-actions">
+              <button type="button" id="photoPick" class="btn btn-outline">Choose photo</button>
+              <button type="button" id="photoRemove" class="btn btn-ghost" hidden>Remove</button>
+            </div>
+            <input type="file" id="photoInput" accept="image/*" hidden>
+          </div>
+        </div>
+      </div>
+      <div class="editor-foot">
+        <button type="button" id="placeDelete" class="btn btn-danger">Delete</button>
+        <span class="grow"></span>
+        <button type="button" id="placeCancel" class="btn btn-ghost">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+
+    <!-- Settings -->
+    <form id="settingsForm" class="editor" hidden novalidate>
+      <div class="editor-head"><h2>Settings</h2></div>
+      <div class="editor-body">
+        <label class="field"><span>Title</span><input name="title" maxlength="80" autocomplete="off"></label>
+        <label class="field"><span>Names</span><input name="names" maxlength="80" autocomplete="off"></label>
+        <label class="field"><span>Together since</span><input type="date" name="since"></label>
+        <div class="field">
+          <span>Categories</span>
+          <ul class="cat-list" id="catList"></ul>
+          <button type="button" id="catAdd" class="btn btn-ghost btn-sm">+ Add category</button>
+        </div>
+        <button type="button" id="disconnectBtn" class="link-btn">Disconnect GitHub on this device</button>
+      </div>
+      <div class="editor-foot">
+        <span class="grow"></span>
+        <button type="button" id="settingsCancel" class="btn btn-ghost">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+
+    <footer class="panel-foot">
+      <div class="foot-view">
+        <button id="editBtn" class="btn btn-ghost" type="button">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.8 9.94l-3.75-3.75L3 17.25zm17.7-10.2a1 1 0 0 0 0-1.42l-2.33-2.33a1 1 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+          Edit
+        </button>
+        <div class="style-switch" id="styleSwitch" role="group" aria-label="Map style"></div>
+      </div>
+      <div class="foot-edit">
+        <button id="addBtn" class="btn btn-primary btn-sm" type="button">+ Add place</button>
+        <button id="settingsBtn" class="btn btn-ghost btn-sm" type="button">Settings</button>
+        <span class="grow"></span>
+        <button id="doneBtn" class="btn btn-ghost btn-sm" type="button">Done</button>
+      </div>
+    </footer>
+  </aside>
+
+  <dialog id="connectDialog" class="dialog">
+    <form id="connectForm">
+      <h2>Connect to GitHub</h2>
+      <p>Changes save straight to your repo <b id="repoName"></b>, and the live site updates about a minute later. You only do this once on each device.</p>
+      <ol>
+        <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a fine-grained token</a> on GitHub.</li>
+        <li>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick this repo.</li>
+        <li>Under <b>Permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li>
+        <li>Generate it, copy it, and paste it below.</li>
+      </ol>
+      <input id="tokenInput" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false" aria-label="GitHub token">
+      <p class="error" id="connectError" hidden></p>
+      <div class="dialog-foot">
+        <button type="button" id="connectCancel" class="btn btn-ghost">Cancel</button>
+        <button type="submit" class="btn btn-primary">Connect</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" integrity="sha384-SYKAG6cglRMN0RVvhNeBY0r3FYKNOJtznwA0v7B5Vp9tr31xAHsZC0DqkQ/pZDmj" crossorigin="anonymous"></script>
+  <script src="places.js"></script>
+  <script src="github.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
