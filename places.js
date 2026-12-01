@@ -179,6 +179,14 @@ window.PLACES = [
     "coords": [123.31058, 9.32728]
   },
   {
+    "id": "birthday-overnight",
+    "title": "Birthday Overnight",
+    "date": "2026-01-24",
+    "category": "home",
+    "city": "Dumaguete",
+    "coords": [123.3122, 9.32165]
+  },
+  {
     "id": "adamo",
     "title": "Adamo",
     "date": "2027-01-07",
