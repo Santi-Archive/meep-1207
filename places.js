@@ -64,5 +64,12 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.29301, 9.31252]
+  },
+  {
+    "id": "hibalag",
+    "title": "Hibalag",
+    "date": "2025-08",
+    "category": "date",
+    "coords": [123.30658, 9.31227]
   }
 ];
