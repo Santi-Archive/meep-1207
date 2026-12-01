@@ -161,5 +161,13 @@ window.PLACES = [
     "category": "date",
     "city": "Dauin",
     "coords": [123.26952, 9.18695]
+  },
+  {
+    "id": "dinner-w-friends",
+    "title": "Dinner w/ Friends",
+    "date": "2025-12-28",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.31059, 9.32713]
   }
 ];
