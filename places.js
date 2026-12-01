@@ -306,5 +306,13 @@ window.PLACES = [
     "category": "trip",
     "city": "Siquijor",
     "coords": [123.52381, 9.1345]
+  },
+  {
+    "id": "u-story",
+    "title": "U Story",
+    "date": "2026-06-14",
+    "category": "food",
+    "city": "Siquijor",
+    "coords": [123.52851, 9.13177]
   }
 ];
