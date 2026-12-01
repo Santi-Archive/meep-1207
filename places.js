@@ -5,7 +5,7 @@ window.STORY = {
   "repo": "Santi-Archive/meep-1207",
   "title": "Our Map",
   "names": "You & Me",
-  "since": "2024-02-14",
+  "since": "2025-12-07",
   "mapStyle": "Soft"
 };
 
