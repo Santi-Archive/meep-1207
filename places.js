@@ -226,5 +226,13 @@ window.PLACES = [
     "category": "home",
     "city": "Dumaguete",
     "coords": [123.29109, 9.31937]
+  },
+  {
+    "id": "graduation",
+    "title": "Graduation",
+    "date": "2026-03",
+    "category": "food",
+    "city": "Valencia",
+    "coords": [123.24603, 9.31535]
   }
 ];
