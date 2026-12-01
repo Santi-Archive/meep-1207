@@ -339,5 +339,13 @@ window.PLACES = [
     "category": "food",
     "city": "Siquijor",
     "coords": [123.507, 9.1466]
+  },
+  {
+    "id": "si-sen-or",
+    "title": "SI, SEÑOR",
+    "date": "2026-07",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.31048, 9.32718]
   }
 ];
