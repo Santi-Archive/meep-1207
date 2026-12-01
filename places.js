@@ -96,5 +96,12 @@ window.PLACES = [
     "category": "date",
     "city": "Dumaguete",
     "coords": [123.30712, 9.31765]
+  },
+  {
+    "id": "seared-primed",
+    "title": "Seared Primed",
+    "date": "2025-11",
+    "category": "date",
+    "coords": [123.89241, 10.3113]
   }
 ];
