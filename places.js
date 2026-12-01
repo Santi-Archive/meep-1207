@@ -252,6 +252,14 @@ window.PLACES = [
     "coords": [123.30741, 9.3105]
   },
   {
+    "id": "el-trimo-cafe",
+    "title": "El Trimo Cafe",
+    "date": "2026-06",
+    "category": "food",
+    "city": "Sibulan",
+    "coords": [123.28451, 9.35642]
+  },
+  {
     "id": "the-colony-movie-date",
     "title": "The Colony Movie Date",
     "date": "2026-06-01",
