@@ -102,6 +102,7 @@ window.PLACES = [
     "title": "Seared Primed",
     "date": "2025-11",
     "category": "date",
+    "city": "Cebu",
     "coords": [123.89241, 10.3113]
   }
 ];
