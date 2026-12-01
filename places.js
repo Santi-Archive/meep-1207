@@ -323,5 +323,13 @@ window.PLACES = [
     "city": "Siquijor",
     "coords": [123.51387, 9.13928],
     "note": "Birthday Dinner"
+  },
+  {
+    "id": "serenity-spa",
+    "title": "Serenity Spa",
+    "date": "2026-06-14",
+    "category": "date",
+    "city": "Siquijor",
+    "coords": [123.49237, 9.1589]
   }
 ];
