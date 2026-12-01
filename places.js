@@ -202,5 +202,13 @@ window.PLACES = [
     "category": "home",
     "city": "Sibulan",
     "coords": [123.27694, 9.35156]
+  },
+  {
+    "id": "cookie-date",
+    "title": "Cookie Date",
+    "date": "2026-02",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.31021, 9.32846]
   }
 ];
