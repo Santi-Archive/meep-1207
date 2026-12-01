@@ -128,5 +128,13 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.30777, 9.31957]
+  },
+  {
+    "id": "carlo-s-place",
+    "title": "Carlo's Place",
+    "date": "2025-11",
+    "category": "home",
+    "city": "Dumaguete",
+    "coords": [123.30619, 9.31784]
   }
 ];
