@@ -331,5 +331,13 @@ window.PLACES = [
     "category": "date",
     "city": "Siquijor",
     "coords": [123.49237, 9.1589]
+  },
+  {
+    "id": "tagbalayon-breakfast",
+    "title": "Tagbalayon Breakfast",
+    "date": "2026-06-15",
+    "category": "food",
+    "city": "Siquijor",
+    "coords": [123.507, 9.1466]
   }
 ];
