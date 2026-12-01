@@ -128,5 +128,14 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.30777, 9.31957]
+  },
+  {
+    "id": "meltin-pot",
+    "title": "Meltin Pot",
+    "date": "2025-11",
+    "category": "date",
+    "city": "Dumaguete",
+    "coords": [123.30724, 9.31997],
+    "note": "PNLE Results"
   }
 ];
