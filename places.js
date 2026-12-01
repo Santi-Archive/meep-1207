@@ -85,6 +85,7 @@ window.PLACES = [
     "title": "Lighthouse",
     "date": "2025-09",
     "category": "date",
+    "city": "Dumaguete",
     "coords": [123.30683, 9.32641]
   }
 ];
