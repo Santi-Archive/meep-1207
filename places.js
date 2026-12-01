@@ -74,13 +74,6 @@ window.PLACES = [
     "coords": [123.30658, 9.31227]
   },
   {
-    "id": "movie-data",
-    "title": "Movie Data",
-    "date": "2025-09",
-    "category": "date",
-    "coords": [123.30689, 9.30942]
-  },
-  {
     "id": "lighthouse",
     "title": "Lighthouse",
     "date": "2025-09",
