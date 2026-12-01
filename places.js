@@ -34,6 +34,14 @@ window.CATEGORIES = {
 
 window.PLACES = [
   {
+    "id": "noelle-s",
+    "title": "Noelle's",
+    "date": "2025-01-03",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.31058, 9.32728]
+  },
+  {
     "id": "first-encounter",
     "title": "First Encounter",
     "date": "2025-08",
@@ -169,14 +177,6 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.31059, 9.32713]
-  },
-  {
-    "id": "noelle-s",
-    "title": "Noelle's",
-    "date": "2026-01",
-    "category": "food",
-    "city": "Dumaguete",
-    "coords": [123.31058, 9.32728]
   },
   {
     "id": "birthday-overnight",
