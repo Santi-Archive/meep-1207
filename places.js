@@ -274,5 +274,13 @@ window.PLACES = [
     "category": "home",
     "city": "Siquijor",
     "coords": [123.51259, 9.14212]
+  },
+  {
+    "id": "drift-kitchen-and-bar",
+    "title": "Drift Kitchen and Bar",
+    "date": "2026-06-13",
+    "category": "food",
+    "city": "Siquijor",
+    "coords": [123.48246, 9.16768]
   }
 ];
