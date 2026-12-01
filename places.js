@@ -70,6 +70,7 @@ window.PLACES = [
     "title": "Hibalag",
     "date": "2025-08",
     "category": "date",
+    "city": "Dumaguete",
     "coords": [123.30658, 9.31227]
   }
 ];
