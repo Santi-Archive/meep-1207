@@ -34,15 +34,6 @@ window.CATEGORIES = {
 
 window.PLACES = [
   {
-    "title": "First real date",
-    "date": "2024-02-24",
-    "category": "date",
-    "city": "New York",
-    "coords": [-73.9654, 40.7829],
-    "note": "A long walk through the park. Write whatever you want to remember here.",
-    "id": "first-real-date"
-  },
-  {
     "title": "Our coffee spot",
     "date": "2024-03-09",
     "category": "food",
