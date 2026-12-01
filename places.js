@@ -48,5 +48,12 @@ window.PLACES = [
     "category": "first",
     "city": "Dumaguete",
     "coords": [123.30752, 9.31957]
+  },
+  {
+    "id": "second-date",
+    "title": "Second Date",
+    "date": "2025-08",
+    "category": "date",
+    "coords": [123.26958, 9.18697]
   }
 ];
