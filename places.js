@@ -282,5 +282,13 @@ window.PLACES = [
     "category": "food",
     "city": "Siquijor",
     "coords": [123.48246, 9.16768]
+  },
+  {
+    "id": "mai-tai",
+    "title": "Mai Tai",
+    "date": "2026-06-13",
+    "category": "food",
+    "city": "Siquijor",
+    "coords": [123.47641, 9.17205]
   }
 ];
