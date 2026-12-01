@@ -184,6 +184,7 @@ window.PLACES = [
     "date": "2027-01-07",
     "category": "food",
     "city": "Dumaguete",
-    "coords": [123.30181, 9.31792]
+    "coords": [123.30181, 9.31792],
+    "note": "First Monthsary"
   }
 ];
