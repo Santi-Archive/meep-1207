@@ -290,5 +290,13 @@ window.PLACES = [
     "category": "food",
     "city": "Siquijor",
     "coords": [123.47641, 9.17205]
+  },
+  {
+    "id": "coco-grove-breakfast",
+    "title": "Coco Grove Breakfast",
+    "date": "2026-06-14",
+    "category": "food",
+    "city": "Siquijor",
+    "coords": [123.51196, 9.14196]
   }
 ];
