@@ -147,19 +147,19 @@ window.PLACES = [
     "note": "PNLE Results"
   },
   {
-    "id": "beach-day-w-friends",
-    "title": "Beach Day w/ Friends",
-    "date": "2025-12",
-    "category": "date",
-    "city": "Dauin",
-    "coords": [123.26952, 9.18695]
-  },
-  {
     "id": "day-one",
     "title": "Day One",
     "date": "2025-12-07",
     "category": "first",
     "city": "Valencia",
     "coords": [123.24373, 9.28271]
+  },
+  {
+    "id": "beach-day-w-friends",
+    "title": "Beach Day w/ Friends",
+    "date": "2025-12-21",
+    "category": "date",
+    "city": "Dauin",
+    "coords": [123.26952, 9.18695]
   }
 ];
