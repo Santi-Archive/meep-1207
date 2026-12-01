@@ -34,15 +34,6 @@ window.CATEGORIES = {
 
 window.PLACES = [
   {
-    "title": "First trip together",
-    "date": "2024-08-03",
-    "category": "trip",
-    "city": "Montauk",
-    "coords": [-71.9545, 41.0359],
-    "note": "Example place.",
-    "id": "first-trip-together"
-  },
-  {
     "title": "Our first apartment",
     "date": "2025-01",
     "category": "home",
