@@ -177,5 +177,13 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.31058, 9.32728]
+  },
+  {
+    "id": "adamo",
+    "title": "Adamo",
+    "date": "2027-01-07",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.30181, 9.31792]
   }
 ];
