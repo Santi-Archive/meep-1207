@@ -112,5 +112,13 @@ window.PLACES = [
     "category": "food",
     "city": "Cebu",
     "coords": [123.89242, 10.31131]
+  },
+  {
+    "id": "sage-health-spa",
+    "title": "Sage Health Spa",
+    "date": "2025-11",
+    "category": "date",
+    "city": "Cebu",
+    "coords": [123.90153, 10.30964]
   }
 ];
