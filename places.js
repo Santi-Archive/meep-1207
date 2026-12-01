@@ -112,5 +112,13 @@ window.PLACES = [
     "category": "home",
     "city": "Cebu",
     "coords": [123.89683, 10.3106]
+  },
+  {
+    "id": "seared-prime",
+    "title": "Seared Prime",
+    "date": "2025-11",
+    "category": "food",
+    "city": "Cebu",
+    "coords": [123.89242, 10.31131]
   }
 ];
