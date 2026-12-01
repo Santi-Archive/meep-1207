@@ -98,14 +98,6 @@ window.PLACES = [
     "coords": [123.30712, 9.31765]
   },
   {
-    "id": "seared-primed",
-    "title": "Seared Primed",
-    "date": "2025-11",
-    "category": "date",
-    "city": "Cebu",
-    "coords": [123.89241, 10.3113]
-  },
-  {
     "id": "sage-health-spa",
     "title": "Sage Health Spa",
     "date": "2025-11",
