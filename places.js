@@ -155,6 +155,14 @@ window.PLACES = [
     "coords": [123.24373, 9.28271]
   },
   {
+    "id": "spa-essential",
+    "title": "Spa Essential",
+    "date": "2025-12-07",
+    "category": "date",
+    "city": "Dumaguete",
+    "coords": [123.30812, 9.32123]
+  },
+  {
     "id": "beach-day-w-friends",
     "title": "Beach Day w/ Friends",
     "date": "2025-12-21",
