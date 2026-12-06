@@ -411,5 +411,13 @@ window.PLACES = [
     "category": "food",
     "city": "Valencia",
     "coords": [123.24535, 9.28119]
+  },
+  {
+    "id": "tok",
+    "title": "TOK",
+    "date": "2026-12-05",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.29307, 9.31237]
   }
 ];
