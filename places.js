@@ -435,5 +435,13 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.30722, 9.32163]
+  },
+  {
+    "id": "anniversary-photobooth",
+    "title": "Anniversary Photobooth",
+    "date": "2026-12-08",
+    "category": "date",
+    "city": "Dumaguete",
+    "coords": [123.30743, 9.31055]
   }
 ];
