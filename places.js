@@ -427,5 +427,13 @@ window.PLACES = [
     "category": "first",
     "city": "Sibulan",
     "coords": [123.26248, 9.35437]
+  },
+  {
+    "id": "anniversary-lunch",
+    "title": "Anniversary Lunch",
+    "date": "2026-12-08",
+    "category": "food",
+    "city": "Dumaguete",
+    "coords": [123.30722, 9.32163]
   }
 ];
