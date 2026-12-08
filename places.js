@@ -419,5 +419,13 @@ window.PLACES = [
     "category": "food",
     "city": "Dumaguete",
     "coords": [123.29307, 9.31237]
+  },
+  {
+    "id": "anniversary",
+    "title": "Anniversary",
+    "date": "2026-12-07",
+    "category": "first",
+    "city": "Sibulan",
+    "coords": [123.26248, 9.35437]
   }
 ];
